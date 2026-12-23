@@ -44,65 +44,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry Marketplace](https://palantir.com)**  
-
-  Enterprise software and ontology packaging marketplace enabling organizations to package, share, and install end-to-end data pipelines, AI workflows, and operational apps across Foundry instances.
-
-
-
-- **[Databricks Marketplace](https://databricks.com)**  
-
-  Open data and AI marketplace powered by Delta Sharing allowing enterprises to exchange live datasets, notebooks, ML models, and solution accelerators across clouds without data replication.
-
-
-
-- **[Snowflake Marketplace](https://snowflake.com)**  
-
-  Cloud data and native application marketplace enabling organizations to discover, query, and monetize live shared datasets and Snowflake Native Apps directly inside their accounts.
-
-
-
-- **[AWS Data Exchange & AWS Marketplace](https://amazon.com)**  
-
-  Enterprise digital catalog for subscribing to, licensing, and deploying third-party software packages, SaaS products, containers, AI models, and live data feeds on AWS.
-
-
-
-- **[Salesforce AppExchange](https://salesforce.com)**  
-
-  Leading enterprise cloud marketplace offering thousands of pre-built business applications, Lightning components, AI agents, and industry solutions integrated with Salesforce CRM.
-
-
-
-- **[ServiceNow Store](https://servicenow.com)**  
-
-  Enterprise workflow and IT service management marketplace featuring certified integrations, spokes, and scoped applications extending the ServiceNow Now Platform.
-
-
-
-- **[Google Cloud Marketplace](https://google.com)**  
-
-  Enterprise cloud catalog enabling organizations to discover, procure, and deploy pre-configured VM images, Kubernetes apps, SaaS offerings, and BigQuery Analytics Hub datasets.
-
-
-
-- **[Microsoft Azure Marketplace](https://microsoft.com)**  
-
-  Global enterprise catalog for deploying certified cloud applications, containers, managed services, and Dynamics 365 / Microsoft 365 extensions under unified Azure billing.
-
-
-
-- **[Atlassian Marketplace](https://atlassian.com)**  
-
-  Developer ecosystem offering thousands of cloud and data-center apps, Forge extensions, and workflow plugins for Jira, Confluence, Bitbucket, and Jira Service Management.
-
-
-
-- **[HubSpot App Marketplace](https://hubspot.com)**  
-
-  Curated enterprise SaaS integration directory connecting HubSpot CRM with thousands of vetted marketing, sales, billing, and data synchronization apps.
+| Platform | Description | Company Size (Revenue / Valuation) | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS Data Exchange & AWS Marketplace](https://amazon.com)** | Enterprise digital catalog for subscribing to, licensing, and deploying third-party software packages, SaaS products, containers, AI models, and live data feeds on AWS. | $716.9B (2025 Revenue) | $0/mo (Pay-as-you-go for AWS infra + ISV app/data fees; e.g., EC2 from ~$0.0042/hr) | Up to $200 credits for 6 months + 30+ Always Free services (ISV apps offer separate 14–30 day trials) |
+| **[Google Cloud Marketplace](https://google.com)** | Enterprise cloud catalog enabling organizations to discover, procure, and deploy pre-configured VM images, Kubernetes apps, SaaS offerings, and BigQuery Analytics Hub datasets. | $402.8B (2025 Revenue) | $0/mo (Pay-as-you-go for GCP infra + ISV app fees; e.g., e2-micro from ~$6.11/mo) | $300 credits for 90 days + Always Free tier (1 e2-micro VM, 5 GB storage, 1 TB BigQuery/mo) |
+| **[Microsoft Azure Marketplace](https://microsoft.com)** | Global enterprise catalog for deploying certified cloud applications, containers, managed services, and Dynamics 365 / Microsoft 365 extensions under unified Azure billing. | $331.8B (FY 2026 Revenue) | $0/mo (Pay-as-you-go for Azure infra + ISV app fees; e.g., B1s VM from ~$7.59/mo) | $200 credits for 30 days + 12 months free popular services + 55+ Always Free services |
+| **[Salesforce AppExchange](https://salesforce.com)** | Leading enterprise cloud marketplace offering thousands of pre-built business applications, Lightning components, AI agents, and industry solutions integrated with Salesforce CRM. | $41.5B (FY 2026 Revenue) | Starts at $25/user/mo (Salesforce Starter Suite; ~56% of apps paid, ~39% free) | 30-day free trial on Salesforce Starter; many AppExchange apps offer free forever plans or 14–30 day trials |
+| **[ServiceNow Store](https://servicenow.com)** | Enterprise workflow and IT service management marketplace featuring certified integrations, spokes, and scoped applications extending the ServiceNow Now Platform. | $13.3B (2025 Revenue) | Starts at ~$70–$100/fulfiller/mo (ITSM Standard estimate; requires Now Platform license) | 30-day free application trial in non-production instances via Now Support |
+| **[Databricks Marketplace](https://databricks.com)** | Open data and AI marketplace powered by Delta Sharing allowing enterprises to exchange live datasets, notebooks, ML models, and solution accelerators across clouds without data replication. | $8.0B+ run-rate (Dec 2026; $236B valuation) | Starts at ~$0.07/DBU (Pay-as-you-go compute + cloud infra) | 14-day free trial with free DBUs + Free Forever Community Edition (15 GB memory, shared cluster) |
+| **[Atlassian Marketplace](https://atlassian.com)** | Developer ecosystem offering thousands of cloud and data-center apps, Forge extensions, and workflow plugins for Jira, Confluence, Bitbucket, and Jira Service Management. | $6.6B (FY 2026 Revenue) | Starts at ~$7.50/user/mo (Jira Standard; ~70% of apps mirror Jira user tiers) | Free forever for up to 10 users (2 GB storage) on Atlassian Cloud & most Marketplace apps |
+| **[Snowflake Marketplace](https://snowflake.com)** | Cloud data and native application marketplace enabling organizations to discover, query, and monetize live shared datasets and Snowflake Native Apps directly inside their accounts. | $6.2B LTM Revenue (2026; $100B+ market cap) | Starts at $2.00/credit (Standard Edition) + ~$23–$40/TB/mo storage | 30-day free trial with $400 in free credits (no credit card required) |
+| **[Palantir Foundry Marketplace](https://palantir.com)** | Enterprise software and ontology packaging marketplace enabling organizations to package, share, and install end-to-end data pipelines, AI workflows, and operational apps across Foundry instances. | $4.48B (2025 Revenue; ~$415B+ market cap) | Starts at ~$250,000/yr (Enterprise Foundry/AIP contracts) | Free Forever AIP/Foundry Developer Tier (sandboxed compute & data volume limits, no overage charges) |
+| **[HubSpot App Marketplace](https://hubspot.com)** | Curated enterprise SaaS integration directory connecting HubSpot CRM with thousands of vetted marketing, sales, billing, and data synchronization apps. | $3.1B (2025 Revenue) | Starts at $15–$20/mo (HubSpot Starter & entry-level paid native apps) | Free Forever CRM (up to 2 users, basic CRM) + free-to-install freemium Marketplace apps |
 
 
 
