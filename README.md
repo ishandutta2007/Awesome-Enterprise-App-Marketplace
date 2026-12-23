@@ -1,48 +1,43 @@
-# Awesome-Enterprise-App-Marketplace
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Enterprise App Marketplace Banner" width="100%" />
+</p>
 
-# Awesome-Enterprise-App-Marketplace
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-App-Marketplace/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-App-Marketplace/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-App-Marketplace?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-## Top Enterprise App Marketplace Ecosystem
+# 🚀 Awesome Enterprise App Marketplace
 
+> **The definitive curated directory of Enterprise App Marketplaces, Cloud Software Catalogs, Data & AI Model Exchanges, Internal Developer Portals (IDPs), and Cloud-Native Helm/Operator Hubs.**
 
+*Last updated: December 2026*
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+Whether you are a **platform engineer**, **enterprise architect**, **data platform lead**, or **SaaS ecosystem builder**, this repository tracks the leading **commercial/SaaS marketplaces** and **open-source projects** that power modern enterprise software discovery, procurement, governance, and deployment.
 
-*Focused on Enterprise Application Catalogs, Data & AI Model Exchanges, Internal Developer Portals, Cloud-Native Helm/Operator Hubs & Extensible Plugin Marketplaces*  
+---
 
-**Last updated: December 2026**
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
+---
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Enterprise App Marketplaces**. These ecosystems enable enterprises, cloud providers, and data platforms to publish, discover, govern, and deploy third-party applications, live data products, AI models, Helm charts, Kubernetes operators, and workflow connectors with unified billing, RBAC governance, and automated lifecycle updates.
+## 📊 Sector Overview & Market Dynamics
 
+The broader global enterprise application market crossed **$547 billion in 2025** and is projected to exceed **$600 billion in 2026**, while the dedicated cloud enterprise application software segment is expanding toward **$59–$60+ billion** alongside rapid AI and multi-cloud adoption. Market dynamics are **moderately concentrated at the infrastructure layer**—where hyperscalers (AWS, Microsoft Azure, Google Cloud) and major SaaS ecosystems (Salesforce, ServiceNow) capture dominant enterprise spend—while **open-source tooling and specialized data/AI exchanges remain vibrantly fragmented** with strong community innovation.
 
+---
 
-**Examples** include Palantir Foundry Marketplace, Databricks Marketplace, Snowflake Marketplace, AWS Data Exchange, Salesforce AppExchange, ServiceNow Store, Google Cloud Marketplace, Azure Marketplace, Atlassian Marketplace, and HubSpot App Marketplace (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, cloud-native application and Helm/Operator hubs (Artifact Hub, Kubeapps, OperatorHub, Harbor), Internal Developer Portal app catalogs (Backstage, Port/OpsLevel OSS alternatives like Roadie/GetPort community tools, Kratix), open data/model exchange protocols (Delta Sharing, Hugging Face Hub, Ollama), and extensible SaaS plugin architectures — ideal for platform engineers, enterprise architects, data platform teams, and SaaS ecosystem builders.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Company Size (Revenue / Valuation) | Pricing (Starting Tier) | Free Tier / Trial Limits |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,134 +52,78 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Palantir Foundry Marketplace](https://palantir.com)** | Enterprise software and ontology packaging marketplace enabling organizations to package, share, and install end-to-end data pipelines, AI workflows, and operational apps across Foundry instances. | $4.48B (2025 Revenue; ~$415B+ market cap) | Starts at ~$250,000/yr (Enterprise Foundry/AIP contracts) | Free Forever AIP/Foundry Developer Tier (sandboxed compute & data volume limits, no overage charges) |
 | **[HubSpot App Marketplace](https://hubspot.com)** | Curated enterprise SaaS integration directory connecting HubSpot CRM with thousands of vetted marketing, sales, billing, and data synchronization apps. | $3.1B (2025 Revenue) | Starts at $15–$20/mo (HubSpot Starter & entry-level paid native apps) | Free Forever CRM (up to 2 users, basic CRM) + free-to-install freemium Marketplace apps |
 
+---
 
+## 🔓 Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.*
 
+- **[Ollama (`ollama/ollama`)](https://github.com/ollama/ollama)** [![GitHub stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
+  Local & enterprise open-source AI model hub and runtime for discovering, pulling, and serving open-weight LLMs across developer and enterprise environments.
 
+- **[Portainer (`portainer/portainer`)](https://github.com/portainer/portainer)** [![GitHub stars](https://img.shields.io/github/stars/portainer/portainer?style=social&color=white)](https://github.com/portainer/portainer/stargazers)  
+  Universal container management platform featuring built-in app templates and self-service application catalogs for Docker, Swarm, and Kubernetes.
 
-- **[Artifact Hub (`artifacthub/hub`)](https://github.com)**  
-
-  Flagship CNCF open-source web-based application catalog and marketplace for discovering, publishing, and installing Helm charts, Kubernetes operators, KEDA scalers, and OPA policies.
-
-
-
-- **[Backstage (Spotify / CNCF)](https://github.com)**  
-
+- **[Backstage (`backstage/backstage`)](https://github.com/backstage/backstage)** [![GitHub stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
   Industry-standard CNCF open-source framework for building Internal Developer Portals featuring a centralized Software Catalog, golden-path templates, and an extensible plugin marketplace.
 
+- **[Helm (`helm/helm`)](https://github.com/helm/helm)** [![GitHub stars](https://img.shields.io/github/stars/helm/helm?style=social&color=white)](https://github.com/helm/helm/stargazers)  
+  The Kubernetes package manager enabling enterprises to package, version, share, and deploy cloud-native applications via distributed chart repositories.
 
-
-- **[Kubeapps (`vmware-tanzu/kubeapps`)](https://github.com)**  
-
-  Open-source web-based dashboard and internal enterprise marketplace enabling teams to browse, deploy, and upgrade packaged Helm, Carvel, and Flux applications on Kubernetes.
-
-
-
-- **[Delta Sharing (`delta-io/delta-sharing`)](https://github.com)**  
-
-  Linux Foundation open-source protocol powering Databricks Marketplace—enabling secure, real-time sharing of live Parquet/Delta Lake datasets and AI models across platforms without vendor lock-in.
-
-
-
-- **[Operator Lifecycle Manager (OLM - Operator Framework)](https://github.com)**  
-
-  CNCF open-source toolkit powering OperatorHub.io, providing an enterprise catalog system to discover, install, and automatically upgrade Kubernetes Operators across clusters.
-
-
-
-- **[Harbor (`goharbor/harbor`)](https://github.com)**  
-
+- **[Harbor (`goharbor/harbor`)](https://github.com/goharbor/harbor)** [![GitHub stars](https://img.shields.io/github/stars/goharbor/harbor?style=social&color=white)](https://github.com/goharbor/harbor/stargazers)  
   CNCF graduated open-source cloud-native registry storing, signing, scanning, and distributing OCI container images, Helm charts, and WebAssembly artifacts across enterprise teams.
 
+- **[Rancher (`rancher/rancher`)](https://github.com/rancher/rancher)** [![GitHub stars](https://img.shields.io/github/stars/rancher/rancher?style=social&color=white)](https://github.com/rancher/rancher/stargazers)  
+  Complete enterprise Kubernetes management platform with an integrated Apps & Marketplace catalog for deploying Helm charts and cluster-wide services.
 
+- **[Argo CD (`argoproj/argo-cd`)](https://github.com/argoproj/argo-cd)** [![GitHub stars](https://img.shields.io/github/stars/argoproj/argo-cd?style=social&color=white)](https://github.com/argoproj/argo-cd/stargazers)  
+  Declarative GitOps continuous delivery tool for Kubernetes powering internal enterprise application catalogs and automated multi-cluster rollouts.
 
-- **[Kratix (`syntasso/kratix`)](https://github.com)**  
-
-  Open-source framework for building composable Internal Developer Platforms where platform teams publish "Promises" (as-a-Service capabilities) into a self-service enterprise marketplace.
-
-
-
-- **[DevLake / DevPod / Coder (`coder/coder`)](https://github.com)**  
-
+- **[Coder (`coder/coder`)](https://github.com/coder/coder)** [![GitHub stars](https://img.shields.io/github/stars/coder/coder?style=social&color=white)](https://github.com/coder/coder/stargazers)  
   Open-source cloud development environment platform providing an internal catalog of standardized Terraform-backed workspace templates for engineering organizations.
 
+- **[Kubeapps (`vmware-tanzu/kubeapps`)](https://github.com/vmware-tanzu/kubeapps)** [![GitHub stars](https://img.shields.io/github/stars/vmware-tanzu/kubeapps?style=social&color=white)](https://github.com/vmware-tanzu/kubeapps/stargazers)  
+  Open-source web-based dashboard and internal enterprise marketplace enabling teams to browse, deploy, and upgrade packaged Helm, Carvel, and Flux applications on Kubernetes.
 
+- **[Artifact Hub (`artifacthub/hub`)](https://github.com/artifacthub/hub)** [![GitHub stars](https://img.shields.io/github/stars/artifacthub/hub?style=social&color=white)](https://github.com/artifacthub/hub/stargazers)  
+  Flagship CNCF open-source web-based application catalog and marketplace for discovering, publishing, and installing Helm charts, Kubernetes operators, KEDA scalers, and OPA policies.
 
-- **[Runtipi (Tipi)](https://github.com)**  
+- **[Operator Lifecycle Manager (`operator-framework/operator-lifecycle-manager`)](https://github.com/operator-framework/operator-lifecycle-manager)** [![GitHub stars](https://img.shields.io/github/stars/operator-framework/operator-lifecycle-manager?style=social&color=white)](https://github.com/operator-framework/operator-lifecycle-manager/stargazers)  
+  CNCF open-source toolkit powering OperatorHub.io, providing an enterprise catalog system to discover, install, and automatically upgrade Kubernetes Operators across clusters.
 
-  Modern self-hosted open-source application orchestrator featuring a curated one-click App Store with automated reverse-proxy routing, TLS certificates, and version updates.
+- **[Delta Sharing (`delta-io/delta-sharing`)](https://github.com/delta-io/delta-sharing)** [![GitHub stars](https://img.shields.io/github/stars/delta-io/delta-sharing?style=social&color=white)](https://github.com/delta-io/delta-sharing/stargazers)  
+  Linux Foundation open-source protocol powering Databricks Marketplace—enabling secure, real-time sharing of live Parquet/Delta Lake datasets and AI models across platforms without vendor lock-in.
 
+- **[Kratix (`syntasso/kratix`)](https://github.com/syntasso/kratix)** [![GitHub stars](https://img.shields.io/github/stars/syntasso/kratix?style=social&color=white)](https://github.com/syntasso/kratix/stargazers)  
+  Open-source framework for building composable Internal Developer Platforms where platform teams publish "Promises" (as-a-Service capabilities) into a self-service enterprise marketplace.
 
+---
 
-- **[CasaOS](https://github.com)**  
+## 🤝 How to Contribute
 
-  Open-source personal and edge cloud OS featuring a sleek visual App Store supporting custom third-party community app catalogs and one-click Docker deployments.
+Contributions are warmly welcome! 🎉 Please open a Pull Request to add or update entries:
+- Keep descriptions factual and concise.
+- Link to official websites or GitHub repositories.
+- Maintain the descending sort order for both tables and open-source star counts.
 
+---
 
+## ⚠️ Disclaimer
 
-- **[Activepieces](https://github.com)**  
+This list is curated for informational and research purposes. Pricing, free tier limits, revenue/valuation figures, and GitHub star counts are point-in-time snapshots and may change over time. Always verify details on the official vendor or project pages.
 
-  Open-source, TypeScript-first enterprise automation platform featuring an extensible npm-based "Pieces" connector marketplace for building and sharing custom SaaS integrations.
+---
 
+## 📈 Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-App-Marketplace&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-App-Marketplace&type=date&legend=top-left)
 
-- **[n8n (`n8n-io/n8n`)](https://github.com)**  
+---
 
-  Self-hostable workflow automation platform with a rich ecosystem of community nodes (`n8n-nodes-*`) enabling plug-and-play enterprise connectors and AI workflow templates.
+## 💖 Support
 
-
-
-- **[Nextcloud App Store (`nextcloud/appstore`)](https://github.com)**  
-
-  Official open-source App Store server and rating platform enabling enterprise administrators to browse, install, and update hundreds of collaborative and AI apps inside Nextcloud Hub.
-
-
-
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com)**  
-
-  Modular open-source enterprise ERP platform backed by an extensive ecosystem of tens of thousands of community modules covering accounting, CRM, inventory, HR, and e-commerce.
-
-
-
-- **[ERPNext / Frappe Framework (`frappe/frappe`)](https://github.com)**  
-
-  Metadata-driven open-source low-code web framework and app ecosystem allowing enterprises to install and compose modular business applications (ERPNext, HRMS, Helpdesk, Insights).
-
-
-
-- **[MedusaJS](https://github.com)**  
-
-  Modular open-source commerce engine designed around a clean plugin and module marketplace architecture as an open alternative to proprietary commerce app stores.
-
-
-
-- **[Directus](https://github.com)**  
-
-  Open-source composable data platform featuring an in-app Extension Marketplace for installing custom interfaces, dashboards, hooks, and API endpoints.
-
-
-
-- **[Strapi](https://github.com)**  
-
-  Leading open-source headless CMS offering an integrated Plugin Marketplace for extending content workflows, media storage, search, and authentication.
-
-
-
-- **[Extism](https://github.com)**  
-
-  Cross-language open-source WebAssembly plug-in system enabling enterprise platforms to safely load, sandbox, and execute third-party marketplace extensions in any language.
-
-
-
-- **[CKAN (`ckan/ckan`)](https://github.com)**  
-
-  World's leading open-source data portal and data exchange platform used by governments and enterprises to catalog, govern, preview, and distribute datasets via APIs.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[DataHub (`datahub-project/datahub`)](https://github.com)** — Open-source metadata platform and internal data marketplace enabling enterprises to discover, govern, and request access to governed data assets.
+Thank you for exploring **Awesome Enterprise App Marketplace**! 🙏 If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it.
+- 🍴 **Fork** it to customize your own internal catalog.
+- 📢 **Share** it with your engineering, platform, and architecture teams.
+- ☕ **Buy me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007) to support ongoing curation and open-source work!
