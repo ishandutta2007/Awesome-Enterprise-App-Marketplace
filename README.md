@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-App-Marketplace/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-App-Marketplace/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-App-Marketplace?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-App-Marketplace/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-App-Marketplace?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -56,45 +56,45 @@ The broader global enterprise application market crossed **$547 billion in 2025*
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.*
 
-- **[Ollama (`ollama/ollama`)](https://github.com/ollama/ollama)** [![GitHub stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
+- **[Ollama (`ollama/ollama`)](https://github.com/ollama/ollama)** [![GitHub_Stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
   Local & enterprise open-source AI model hub and runtime for discovering, pulling, and serving open-weight LLMs across developer and enterprise environments.
 
-- **[Portainer (`portainer/portainer`)](https://github.com/portainer/portainer)** [![GitHub stars](https://img.shields.io/github/stars/portainer/portainer?style=social&color=white)](https://github.com/portainer/portainer/stargazers)  
+- **[Portainer (`portainer/portainer`)](https://github.com/portainer/portainer)** [![GitHub_Stars](https://img.shields.io/github/stars/portainer/portainer?style=social&color=white)](https://github.com/portainer/portainer/stargazers)  
   Universal container management platform featuring built-in app templates and self-service application catalogs for Docker, Swarm, and Kubernetes.
 
-- **[Backstage (`backstage/backstage`)](https://github.com/backstage/backstage)** [![GitHub stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
+- **[Backstage (`backstage/backstage`)](https://github.com/backstage/backstage)** [![GitHub_Stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
   Industry-standard CNCF open-source framework for building Internal Developer Portals featuring a centralized Software Catalog, golden-path templates, and an extensible plugin marketplace.
 
-- **[Helm (`helm/helm`)](https://github.com/helm/helm)** [![GitHub stars](https://img.shields.io/github/stars/helm/helm?style=social&color=white)](https://github.com/helm/helm/stargazers)  
+- **[Helm (`helm/helm`)](https://github.com/helm/helm)** [![GitHub_Stars](https://img.shields.io/github/stars/helm/helm?style=social&color=white)](https://github.com/helm/helm/stargazers)  
   The Kubernetes package manager enabling enterprises to package, version, share, and deploy cloud-native applications via distributed chart repositories.
 
-- **[Harbor (`goharbor/harbor`)](https://github.com/goharbor/harbor)** [![GitHub stars](https://img.shields.io/github/stars/goharbor/harbor?style=social&color=white)](https://github.com/goharbor/harbor/stargazers)  
+- **[Harbor (`goharbor/harbor`)](https://github.com/goharbor/harbor)** [![GitHub_Stars](https://img.shields.io/github/stars/goharbor/harbor?style=social&color=white)](https://github.com/goharbor/harbor/stargazers)  
   CNCF graduated open-source cloud-native registry storing, signing, scanning, and distributing OCI container images, Helm charts, and WebAssembly artifacts across enterprise teams.
 
-- **[Rancher (`rancher/rancher`)](https://github.com/rancher/rancher)** [![GitHub stars](https://img.shields.io/github/stars/rancher/rancher?style=social&color=white)](https://github.com/rancher/rancher/stargazers)  
+- **[Rancher (`rancher/rancher`)](https://github.com/rancher/rancher)** [![GitHub_Stars](https://img.shields.io/github/stars/rancher/rancher?style=social&color=white)](https://github.com/rancher/rancher/stargazers)  
   Complete enterprise Kubernetes management platform with an integrated Apps & Marketplace catalog for deploying Helm charts and cluster-wide services.
 
-- **[Argo CD (`argoproj/argo-cd`)](https://github.com/argoproj/argo-cd)** [![GitHub stars](https://img.shields.io/github/stars/argoproj/argo-cd?style=social&color=white)](https://github.com/argoproj/argo-cd/stargazers)  
+- **[Argo CD (`argoproj/argo-cd`)](https://github.com/argoproj/argo-cd)** [![GitHub_Stars](https://img.shields.io/github/stars/argoproj/argo-cd?style=social&color=white)](https://github.com/argoproj/argo-cd/stargazers)  
   Declarative GitOps continuous delivery tool for Kubernetes powering internal enterprise application catalogs and automated multi-cluster rollouts.
 
-- **[Coder (`coder/coder`)](https://github.com/coder/coder)** [![GitHub stars](https://img.shields.io/github/stars/coder/coder?style=social&color=white)](https://github.com/coder/coder/stargazers)  
+- **[Coder (`coder/coder`)](https://github.com/coder/coder)** [![GitHub_Stars](https://img.shields.io/github/stars/coder/coder?style=social&color=white)](https://github.com/coder/coder/stargazers)  
   Open-source cloud development environment platform providing an internal catalog of standardized Terraform-backed workspace templates for engineering organizations.
 
-- **[Kubeapps (`vmware-tanzu/kubeapps`)](https://github.com/vmware-tanzu/kubeapps)** [![GitHub stars](https://img.shields.io/github/stars/vmware-tanzu/kubeapps?style=social&color=white)](https://github.com/vmware-tanzu/kubeapps/stargazers)  
+- **[Kubeapps (`vmware-tanzu/kubeapps`)](https://github.com/vmware-tanzu/kubeapps)** [![GitHub_Stars](https://img.shields.io/github/stars/vmware-tanzu/kubeapps?style=social&color=white)](https://github.com/vmware-tanzu/kubeapps/stargazers)  
   Open-source web-based dashboard and internal enterprise marketplace enabling teams to browse, deploy, and upgrade packaged Helm, Carvel, and Flux applications on Kubernetes.
 
-- **[Artifact Hub (`artifacthub/hub`)](https://github.com/artifacthub/hub)** [![GitHub stars](https://img.shields.io/github/stars/artifacthub/hub?style=social&color=white)](https://github.com/artifacthub/hub/stargazers)  
+- **[Artifact Hub (`artifacthub/hub`)](https://github.com/artifacthub/hub)** [![GitHub_Stars](https://img.shields.io/github/stars/artifacthub/hub?style=social&color=white)](https://github.com/artifacthub/hub/stargazers)  
   Flagship CNCF open-source web-based application catalog and marketplace for discovering, publishing, and installing Helm charts, Kubernetes operators, KEDA scalers, and OPA policies.
 
-- **[Operator Lifecycle Manager (`operator-framework/operator-lifecycle-manager`)](https://github.com/operator-framework/operator-lifecycle-manager)** [![GitHub stars](https://img.shields.io/github/stars/operator-framework/operator-lifecycle-manager?style=social&color=white)](https://github.com/operator-framework/operator-lifecycle-manager/stargazers)  
+- **[Operator Lifecycle Manager (`operator-framework/operator-lifecycle-manager`)](https://github.com/operator-framework/operator-lifecycle-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/operator-framework/operator-lifecycle-manager?style=social&color=white)](https://github.com/operator-framework/operator-lifecycle-manager/stargazers)  
   CNCF open-source toolkit powering OperatorHub.io, providing an enterprise catalog system to discover, install, and automatically upgrade Kubernetes Operators across clusters.
 
-- **[Delta Sharing (`delta-io/delta-sharing`)](https://github.com/delta-io/delta-sharing)** [![GitHub stars](https://img.shields.io/github/stars/delta-io/delta-sharing?style=social&color=white)](https://github.com/delta-io/delta-sharing/stargazers)  
+- **[Delta Sharing (`delta-io/delta-sharing`)](https://github.com/delta-io/delta-sharing)** [![GitHub_Stars](https://img.shields.io/github/stars/delta-io/delta-sharing?style=social&color=white)](https://github.com/delta-io/delta-sharing/stargazers)  
   Linux Foundation open-source protocol powering Databricks Marketplace—enabling secure, real-time sharing of live Parquet/Delta Lake datasets and AI models across platforms without vendor lock-in.
 
-- **[Kratix (`syntasso/kratix`)](https://github.com/syntasso/kratix)** [![GitHub stars](https://img.shields.io/github/stars/syntasso/kratix?style=social&color=white)](https://github.com/syntasso/kratix/stargazers)  
+- **[Kratix (`syntasso/kratix`)](https://github.com/syntasso/kratix)** [![GitHub_Stars](https://img.shields.io/github/stars/syntasso/kratix?style=social&color=white)](https://github.com/syntasso/kratix/stargazers)  
   Open-source framework for building composable Internal Developer Platforms where platform teams publish "Promises" (as-a-Service capabilities) into a self-service enterprise marketplace.
 
 ---
@@ -104,13 +104,13 @@ The broader global enterprise application market crossed **$547 billion in 2025*
 Contributions are warmly welcome! 🎉 Please open a Pull Request to add or update entries:
 - Keep descriptions factual and concise.
 - Link to official websites or GitHub repositories.
-- Maintain the descending sort order for both tables and open-source star counts.
+- Maintain the descending sort order for both tables and open-source Stars_Counts.
 
 ---
 
 ## ⚠️ Disclaimer
 
-This list is curated for informational and research purposes. Pricing, free tier limits, revenue/valuation figures, and GitHub star counts are point-in-time snapshots and may change over time. Always verify details on the official vendor or project pages.
+This list is curated for informational and research purposes. Pricing, free tier limits, revenue/valuation figures, and GitHub Stars_Counts are point-in-time snapshots and may change over time. Always verify details on the official vendor or project pages.
 
 ---
 
@@ -127,3 +127,12 @@ Thank you for exploring **Awesome Enterprise App Marketplace**! 🙏 If you foun
 - 🍴 **Fork** it to customize your own internal catalog.
 - 📢 **Share** it with your engineering, platform, and architecture teams.
 - ☕ **Buy me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007) to support ongoing curation and open-source work!
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-App-Marketplace&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-App-Marketplace_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-App-Marketplace_growth.svg">
+  </picture>
+</a>
